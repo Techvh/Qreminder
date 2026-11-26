@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+    <key>CFBundleExecutable</key><string>Qreminder</string>
+    <key>CFBundleIdentifier</key><string>local.qreminder.Qreminder</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleName</key><string>Qreminder</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.3</string>
+    <key>CFBundleVersion</key><string>4</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>NSRemindersFullAccessUsageDescription</key>
+    <string>Qreminder 需要访问提醒事项，以便保存你确认创建的定时提醒。</string>
+    <key>NSServices</key>
+    <array>
+        <dict>
+            <key>NSMenuItem</key>
+            <dict><key>default</key><string>用 Qreminder 创建提醒</string></dict>
+            <key>NSMessage</key><string>createReminder</string>
+            <key>NSPortName</key><string>Qreminder</string>
+            <key>NSSendTypes</key>
+            <array><string>public.utf8-plain-text</string><string>NSStringPboardType</string></array>
+            <key>NSRequiredContext</key><dict/>
+        </dict>
+    </array>
+</dict>
+</plist>
