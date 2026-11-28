@@ -7,8 +7,9 @@ trap 'rm -rf "$work"' EXIT
 
 sdk="$(xcrun --sdk macosx --show-sdk-path)"
 app="$work/Qreminder.app"
-mkdir -p "$app/Contents/MacOS" build
+mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources" build
 cp Info.plist "$app/Contents/Info.plist"
+cp Resources/Qreminder.icns "$app/Contents/Resources/"
 
 for arch in arm64 x86_64; do
     xcrun clang -isysroot "$sdk" -target "$arch-apple-macosx14.0" -fobjc-arc -O -Wall -Wextra -Werror \
